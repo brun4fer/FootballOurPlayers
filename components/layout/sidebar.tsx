@@ -122,7 +122,7 @@ export function Sidebar() {
           <p className="truncate font-semibold tracking-wide text-cyan-300">{productName}</p>
           <p className="text-xs text-muted-foreground">Management and performance analysis</p>
         </div>
-        <a href={PORTAL_URL} className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-cyan-300 transition hover:bg-cyan-500/10 hover:text-cyan-100" title="Voltar ao All-in-One Football Ecosystem" aria-label="Voltar ao All-in-One Football Ecosystem"><ArrowLeft className="h-4 w-4" /></a>
+        <a href={PORTAL_URL} target="_blank" rel="noreferrer" className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-cyan-300 transition hover:bg-cyan-500/10 hover:text-cyan-100" title="Abrir o All-in-One Football Ecosystem fora desta aplicação" aria-label="Abrir o All-in-One Football Ecosystem fora desta aplicação"><ArrowLeft className="h-4 w-4" /></a>
       </div>
       <nav className="grid grid-cols-2 gap-1 p-2 md:grid-cols-1">
         {visibleLinks.map(({ href, label, icon: Icon, children }) => {
