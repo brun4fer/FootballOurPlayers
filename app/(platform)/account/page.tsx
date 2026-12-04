@@ -28,7 +28,7 @@ export default async function AccountPage({ searchParams }: { searchParams: Prom
         <label className="block space-y-1 text-sm"><span>Palavra-passe atual</span><input name="currentPassword" type="password" required className="w-full rounded-md border bg-background px-3 py-2" /></label>
         <label className="block space-y-1 text-sm"><span>Nova palavra-passe</span><input name="newPassword" type="password" minLength={10} required className="w-full rounded-md border bg-background px-3 py-2" /></label>
         <label className="block space-y-1 text-sm"><span>Confirmar nova palavra-passe</span><input name="confirmPassword" type="password" minLength={10} required className="w-full rounded-md border bg-background px-3 py-2" /></label>
-        <button className="rounded-md bg-cyan-600 px-4 py-2 font-medium text-white hover:bg-cyan-500">Guardar credenciais</button>
+        <button className="rounded-md bg-primary px-4 py-2 font-medium text-white hover:bg-primary">Guardar credenciais</button>
       </form>
     </div>
   );

@@ -64,19 +64,19 @@ export function PlayerRankingInsights({
               </CardHeader>
               <CardContent className="space-y-3">
                 <div className="space-y-2">
-                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-cyan-300">
+                  <p className="text-xs font-semibold uppercase tracking-[0.12em] text-primary">
                     Top {topCount}
                   </p>
                   <div className="space-y-2">
                     {topRows.map((row, index) => (
                       <div
                         key={`${metric.key}-top-${row.label}`}
-                        className="flex items-center justify-between rounded-lg border border-cyan-400/20 bg-cyan-500/5 px-3 py-2"
+                        className="flex items-center justify-between rounded-lg border border-primary/20 bg-primary/5 px-3 py-2"
                       >
                         <p className="text-sm">
                           {index + 1}. {row.label}
                         </p>
-                        <p className="text-sm font-semibold text-cyan-200">
+                        <p className="text-sm font-semibold text-primary">
                           {formatMetric(row[metric.key])}%
                         </p>
                       </div>

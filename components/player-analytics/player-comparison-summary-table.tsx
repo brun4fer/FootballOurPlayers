@@ -167,7 +167,7 @@ export function PlayerComparisonSummaryTable({
                       onClick={() => handleSort(column.key)}
                       className={cn(
                         "flex items-center gap-1 text-left text-xs font-semibold uppercase tracking-[0.12em] text-muted-foreground transition-colors hover:text-foreground",
-                        active && "text-cyan-200",
+                        active && "text-primary",
                       )}
                     >
                       <span>{column.label}</span>
@@ -202,7 +202,7 @@ export function PlayerComparisonSummaryTable({
                         "whitespace-nowrap",
                         column.key === "label" && "font-medium text-foreground",
                         bestValue &&
-                          "font-semibold text-cyan-200 shadow-[inset_0_0_0_1px_rgba(34,211,238,0.25)]",
+                          "font-semibold text-primary shadow-[inset_0_0_0_1px_rgba(34,211,238,0.25)]",
                       )}
                     >
                       {column.render(row)}

@@ -119,10 +119,10 @@ export function Sidebar() {
           className="h-9 w-9 shrink-0 rounded-md border border-border/70 bg-background object-contain"
         />
         <div className="min-w-0">
-          <p className="truncate font-semibold tracking-wide text-cyan-300">{productName}</p>
+          <p className="truncate font-semibold tracking-wide text-primary">{productName}</p>
           <p className="text-xs text-muted-foreground">Management and performance analysis</p>
         </div>
-        <a href={PORTAL_URL} target="_blank" rel="noreferrer" className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-cyan-300 transition hover:bg-cyan-500/10 hover:text-cyan-100" title="Abrir o All-in-One Football Ecosystem fora desta aplicação" aria-label="Abrir o All-in-One Football Ecosystem fora desta aplicação"><ArrowLeft className="h-4 w-4" /></a>
+        <a href={PORTAL_URL} target="_blank" rel="noreferrer" className="ml-auto inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg text-primary transition hover:bg-primary/10 hover:text-primary" title="Abrir o All-in-One Football Ecosystem fora desta aplicação" aria-label="Abrir o All-in-One Football Ecosystem fora desta aplicação"><ArrowLeft className="h-4 w-4" /></a>
       </div>
       <nav className="grid grid-cols-2 gap-1 p-2 md:grid-cols-1">
         {visibleLinks.map(({ href, label, icon: Icon, children }) => {
@@ -138,7 +138,7 @@ export function Sidebar() {
                   className={cn(
                     "flex items-center gap-2 rounded-lg px-3 py-2 text-sm transition-colors",
                     active
-                      ? "bg-cyan-500/15 text-cyan-200 ring-1 ring-cyan-400/50"
+                      ? "bg-primary/15 text-primary ring-1 ring-primary/50"
                       : "text-muted-foreground hover:bg-accent/40 hover:text-foreground",
                   )}
                 >
@@ -179,7 +179,7 @@ export function Sidebar() {
               className={cn(
                 "flex items-center gap-2 rounded-lg px-3 py-2 text-sm transition-colors",
                 active
-                  ? "bg-cyan-500/15 text-cyan-200 ring-1 ring-cyan-400/50"
+                  ? "bg-primary/15 text-primary ring-1 ring-primary/50"
                   : "text-muted-foreground hover:bg-accent/40 hover:text-foreground",
               )}
             >

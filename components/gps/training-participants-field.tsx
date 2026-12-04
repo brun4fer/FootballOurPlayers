@@ -34,7 +34,7 @@ export function TrainingParticipantsField({
       <div className="grid max-h-64 gap-2 overflow-y-auto rounded-lg border border-border bg-background/40 p-3 sm:grid-cols-2 lg:grid-cols-3">
         {players.map((player) => (
           <label key={player.id} className="flex cursor-pointer items-center gap-2 rounded-md border border-border/60 px-3 py-2 text-sm hover:bg-accent/30">
-            <input type="checkbox" name="playerIds" value={player.id} checked={selected.has(player.id)} onChange={() => toggle(player.id)} className="h-4 w-4 accent-cyan-400" />
+            <input type="checkbox" name="playerIds" value={player.id} checked={selected.has(player.id)} onChange={() => toggle(player.id)} className="h-4 w-4 accent-primary" />
             <span className="truncate">{player.name}</span>
           </label>
         ))}

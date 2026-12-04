@@ -34,7 +34,7 @@ export default async function PlatformLayout({
             </div>
           </div>
           <div className="flex items-center gap-3">
-            <a href="/account" className="text-right text-xs hover:text-cyan-300">
+            <a href="/account" className="text-right text-xs hover:text-primary">
               <span className="block font-medium">{user.username}</span>
               <span className="block text-muted-foreground">{user.workspaceName}</span>
             </a>

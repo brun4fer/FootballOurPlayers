@@ -274,15 +274,15 @@ export default async function PublicReportPage({ params }: PublicReportPageProps
         <CardContent className="grid gap-3 sm:grid-cols-3">
           <div className="rounded-lg border border-border/70 bg-card/40 px-3 py-2">
             <p className="text-xs text-muted-foreground">Player name</p>
-            <p className="mt-1 text-sm font-semibold text-cyan-200">{playerLabel}</p>
+            <p className="mt-1 text-sm font-semibold text-primary">{playerLabel}</p>
           </div>
           <div className="rounded-lg border border-border/70 bg-card/40 px-3 py-2">
             <p className="text-xs text-muted-foreground">Competition</p>
-            <p className="mt-1 text-sm font-semibold text-cyan-200">{competitionName}</p>
+            <p className="mt-1 text-sm font-semibold text-primary">{competitionName}</p>
           </div>
           <div className="rounded-lg border border-border/70 bg-card/40 px-3 py-2">
             <p className="text-xs text-muted-foreground">Matchdays</p>
-            <p className="mt-1 text-sm font-semibold text-cyan-200">{matchdaysLabel}</p>
+            <p className="mt-1 text-sm font-semibold text-primary">{matchdaysLabel}</p>
           </div>
         </CardContent>
       </Card>

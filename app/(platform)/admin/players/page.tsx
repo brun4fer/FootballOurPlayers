@@ -129,7 +129,7 @@ export default async function AdminPlayersPage({
               <Input id="weight" name="weight" type="number" min={0} />
             </div>
             <label className="flex items-center gap-2 rounded-lg border border-border/70 px-3 py-2 text-sm">
-              <input type="checkbox" name="isGoalkeeper" className="h-4 w-4 accent-cyan-400" />
+              <input type="checkbox" name="isGoalkeeper" className="h-4 w-4 accent-primary" />
               Goalkeeper
             </label>
             <Button className="xl:col-span-1">Save</Button>
@@ -266,7 +266,7 @@ export default async function AdminPlayersPage({
                               type="checkbox"
                               name="isGoalkeeper"
                               defaultChecked={player.isGoalkeeper}
-                              className="h-4 w-4 accent-cyan-400"
+                              className="h-4 w-4 accent-primary"
                             />
                             Goalkeeper
                           </label>

@@ -18,7 +18,7 @@ export function TeamAnalyticsTable({ rows }: { rows: TeamAnalyticsTableRow[] }) 
             <TableRow key={row.metric}>
               <TableCell className="font-medium text-foreground">{row.metric}</TableCell>
               <TableCell className="text-right">{row.total}</TableCell>
-              <TableCell className="text-right font-semibold text-cyan-200">
+              <TableCell className="text-right font-semibold text-primary">
                 {formatMetric(row.percentage)}%
               </TableCell>
               <TableCell className="text-right">{formatMetric(row.per90)}</TableCell>

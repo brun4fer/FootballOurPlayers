@@ -29,7 +29,7 @@ export default async function AdminPasswordPage({
           <span>Confirmar nova palavra-passe</span>
           <input name="confirmation" type="password" minLength={10} autoComplete="new-password" required className="w-full rounded-md border bg-background px-3 py-2" />
         </label>
-        <button className="w-full rounded-md bg-cyan-600 px-4 py-2 font-medium text-white hover:bg-cyan-500">Guardar nova palavra-passe</button>
+        <button className="w-full rounded-md bg-primary px-4 py-2 font-medium text-white hover:bg-primary">Guardar nova palavra-passe</button>
       </form>
     </section>
   );

@@ -237,7 +237,7 @@ export function PlayerMetricEvolutionChart({
                     <span
                       className={
                         summary.consistency === "Consistente"
-                          ? "rounded-full border border-cyan-400/30 bg-cyan-500/10 px-2 py-0.5 text-[11px] font-medium text-cyan-200"
+                          ? "rounded-full border border-primary/30 bg-primary/10 px-2 py-0.5 text-[11px] font-medium text-primary"
                           : "rounded-full border border-orange-400/30 bg-orange-500/10 px-2 py-0.5 text-[11px] font-medium text-orange-200"
                       }
                     >
@@ -250,7 +250,7 @@ export function PlayerMetricEvolutionChart({
                   <p className="text-xs uppercase tracking-[0.12em] text-muted-foreground">
                     Average
                   </p>
-                  <p className="text-sm font-semibold text-cyan-200">
+                  <p className="text-sm font-semibold text-primary">
                     {formatValue(summary.average, displayMode)}
                   </p>
                 </div>
@@ -326,7 +326,7 @@ export function PlayerMetricEvolutionChart({
                               />
                               <span className="text-sm text-foreground">{entry.name}</span>
                             </div>
-                            <span className="text-sm font-semibold text-cyan-200">
+                            <span className="text-sm font-semibold text-primary">
                               {formatValue(entry.value, displayMode)}
                             </span>
                           </div>

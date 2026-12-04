@@ -24,12 +24,12 @@ export default function AdminHomePage() {
       <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
         {links.map((link) => (
           <Link key={link.href} href={link.href}>
-            <Card className="h-full border-border/60 transition-colors hover:border-cyan-400/60">
+            <Card className="h-full border-border/60 transition-colors hover:border-primary/60">
               <CardHeader>
                 <CardTitle>{link.title}</CardTitle>
                 <CardDescription>{link.description}</CardDescription>
               </CardHeader>
-              <CardContent className="text-sm text-cyan-300">Open section</CardContent>
+              <CardContent className="text-sm text-primary">Open section</CardContent>
             </Card>
           </Link>
         ))}

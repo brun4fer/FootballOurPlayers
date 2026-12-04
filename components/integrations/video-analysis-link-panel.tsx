@@ -70,7 +70,7 @@ export function VideoAnalysisLinkPanel() {
       <CardHeader>
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div>
-            <CardTitle className="flex items-center gap-2"><Link2 className="h-5 w-5 text-cyan-300" />VideoAnaliseJogadores</CardTitle>
+            <CardTitle className="flex items-center gap-2"><Link2 className="h-5 w-5 text-primary" />VideoAnaliseJogadores</CardTitle>
             <CardDescription className="mt-2 max-w-2xl">
               Create a temporary, single-use code here and paste it into VideoAnaliseJogadores. No shared usernames or global synchronization tokens are used.
             </CardDescription>
@@ -99,7 +99,7 @@ export function VideoAnalysisLinkPanel() {
             )}
           </div>
         )}
-        {message ? <p className="text-sm text-cyan-200">{message}</p> : null}
+        {message ? <p className="text-sm text-primary">{message}</p> : null}
       </CardContent>
     </Card>
   );

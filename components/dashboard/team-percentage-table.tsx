@@ -41,15 +41,15 @@ export function TeamPercentageTable({ rows, goalkeeper }: TeamPercentageTablePro
       <div className="grid gap-3 sm:grid-cols-3">
         <div className="rounded-lg border border-border/70 bg-card/40 px-3 py-2">
           <p className="text-xs text-muted-foreground">Total Saves</p>
-          <p className="mt-1 text-lg font-semibold text-cyan-200">{goalkeeper.totalSaves}</p>
+          <p className="mt-1 text-lg font-semibold text-primary">{goalkeeper.totalSaves}</p>
         </div>
         <div className="rounded-lg border border-border/70 bg-card/40 px-3 py-2">
           <p className="text-xs text-muted-foreground">Total Incomplete Saves</p>
-          <p className="mt-1 text-lg font-semibold text-cyan-200">{goalkeeper.totalIncompleteSaves}</p>
+          <p className="mt-1 text-lg font-semibold text-primary">{goalkeeper.totalIncompleteSaves}</p>
         </div>
         <div className="rounded-lg border border-border/70 bg-card/40 px-3 py-2">
           <p className="text-xs text-muted-foreground">Save Percentage</p>
-          <p className="mt-1 text-lg font-semibold text-cyan-200">{formatMetric(goalkeeper.savePercentage)}%</p>
+          <p className="mt-1 text-lg font-semibold text-primary">{formatMetric(goalkeeper.savePercentage)}%</p>
         </div>
       </div>
     </div>

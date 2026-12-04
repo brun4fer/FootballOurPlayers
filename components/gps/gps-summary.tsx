@@ -16,7 +16,7 @@ export function GpsSummary({ values }: { values: GpsValues }) {
       {summaryMetrics.map((metric) => (
         <Card key={metric.key}>
           <CardHeader className="pb-2"><CardTitle className="text-sm text-muted-foreground">{metric.title}</CardTitle></CardHeader>
-          <CardContent><p className="text-2xl font-semibold text-cyan-200">{formatGpsValue(values[metric.key], metric.key)}</p></CardContent>
+          <CardContent><p className="text-2xl font-semibold text-primary">{formatGpsValue(values[metric.key], metric.key)}</p></CardContent>
         </Card>
       ))}
     </div>

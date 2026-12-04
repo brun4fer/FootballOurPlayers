@@ -207,7 +207,7 @@ export default async function AdminStatsPage({ searchParams }: StatsPageProps) {
               {teamTotalStatFields.map((field) => (
                 <div key={field.key} className="rounded-lg border border-border/70 bg-card/40 px-3 py-2">
                   <p className="text-xs text-muted-foreground">{field.label}</p>
-                  <p className="mt-1 text-lg font-semibold text-cyan-200">{totalsByKey[field.key] ?? 0}</p>
+                  <p className="mt-1 text-lg font-semibold text-primary">{totalsByKey[field.key] ?? 0}</p>
                 </div>
               ))}
             </div>
@@ -216,7 +216,7 @@ export default async function AdminStatsPage({ searchParams }: StatsPageProps) {
       ) : null}
 
       {synchronizedMatch ? (
-        <Card className="border-cyan-400/30 bg-cyan-400/5">
+        <Card className="border-primary/30 bg-primary/5">
           <CardHeader>
             <CardTitle>Managed by VideoAnaliseJogadores</CardTitle>
             <CardDescription>

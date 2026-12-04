@@ -39,7 +39,7 @@ export default async function AdminAccessPage({
           />
         </label>
 
-        <button className="w-full rounded-md bg-cyan-600 px-4 py-2 font-medium text-white hover:bg-cyan-500">
+        <button className="w-full rounded-md bg-primary px-4 py-2 font-medium text-white hover:bg-primary">
           Aceder à administração
         </button>
       </form>

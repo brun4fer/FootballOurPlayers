@@ -13,7 +13,7 @@ export function StatCard({
     <Card className="border-border/60">
       <CardHeader className="pb-2">
         <CardDescription>{title}</CardDescription>
-        <CardTitle className="font-[var(--font-heading)] text-2xl text-cyan-200">{value}</CardTitle>
+        <CardTitle className="font-[var(--font-heading)] text-2xl text-primary">{value}</CardTitle>
       </CardHeader>
       {description ? (
         <CardContent className="pt-0 text-xs text-muted-foreground">{description}</CardContent>

@@ -31,7 +31,7 @@ export default async function LoginPage({
           <span>Palavra-passe</span>
           <input name="password" type="password" autoComplete="current-password" required className="w-full rounded-md border bg-background px-3 py-2" />
         </label>
-        <button className="w-full rounded-md bg-cyan-600 px-4 py-2 font-medium text-white hover:bg-cyan-500">Entrar</button>
+        <button className="w-full rounded-md bg-primary px-4 py-2 font-medium text-white hover:bg-primary">Entrar</button>
       </form>
     </main>
   );

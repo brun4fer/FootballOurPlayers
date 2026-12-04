@@ -109,7 +109,7 @@ export function PlayerMetricFocusChart({ rows }: { rows: ComparisonSummaryRow[] 
                       />
                       <p className="text-sm font-semibold text-foreground">{current.label}</p>
                     </div>
-                    <p className="mt-2 text-lg font-semibold text-cyan-200">
+                    <p className="mt-2 text-lg font-semibold text-primary">
                       {current.value.toFixed(2)}%
                     </p>
                     {comparisonTarget ? (

@@ -115,7 +115,7 @@ export default async function AdminTeamsPage() {
                   </TableCell>
                   <TableCell>
                     {team.isFixedHomeTeam ? (
-                      <p className="mb-2 text-xs font-medium text-cyan-300">Fixed home team</p>
+                      <p className="mb-2 text-xs font-medium text-primary">Fixed home team</p>
                     ) : null}
                     <form action={updateTeamAction} className="grid gap-2">
                       <input type="hidden" name="id" value={team.id} />
