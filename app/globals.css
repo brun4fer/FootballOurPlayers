@@ -21,6 +21,10 @@
   --radius: 0.85rem;
 }
 
+html[data-area="our-team"] { --primary: 158 77% 57%; --ring: 158 77% 57%; }
+html[data-area="our-players"] { --primary: 38 90% 64%; --ring: 38 90% 64%; }
+html[data-area="training"] { --primary: 350 94% 72%; --ring: 350 94% 72%; }
+
 .light {
   --background: 220 35% 97%;
   --foreground: 222 34% 10%;

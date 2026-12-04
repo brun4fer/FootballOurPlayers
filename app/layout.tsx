@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Manrope, Space_Grotesk } from "next/font/google";
 
 import { ThemeProvider } from "@/components/providers/theme-provider";
+import { AreaTheme } from "@/components/providers/area-theme";
 import { APP_DESCRIPTION, APP_MANIFEST_VERSION, APP_NAME } from "@/lib/app-config";
 
 import "./globals.css";
@@ -41,6 +42,7 @@ export default function RootLayout({
         suppressHydrationWarning
         className={`${bodyFont.variable} ${headingFont.variable} font-[var(--font-body)]`}
       >
+        <AreaTheme />
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
           {children}
         </ThemeProvider>
