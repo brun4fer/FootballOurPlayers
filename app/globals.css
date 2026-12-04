@@ -50,7 +50,7 @@ html[data-area="training"] { --primary: 350 94% 72%; --ring: 350 94% 72%; }
 body {
   @apply bg-background text-foreground antialiased;
   background-image:
-    radial-gradient(circle at 20% -15%, rgba(0, 229, 255, 0.18), transparent 35%),
+    radial-gradient(circle at 20% -15%, hsl(var(--primary) / 0.18), transparent 35%),
     radial-gradient(circle at 90% 0%, rgba(255, 0, 153, 0.13), transparent 30%);
 }
 

@@ -52,7 +52,7 @@ export default async function GpsTeamsPage({ searchParams }: PageProps) {
                 </Card>
                 <Card>
                   <CardHeader><CardTitle>{metric.label} Evolution</CardTitle><CardDescription>Collective evolution from match to match.</CardDescription></CardHeader>
-                  <CardContent><GpsEvolutionChart data={evolutionData} series={[{ key: "team", label: base.teamName, color: "#22d3ee" }]} unit={metric.unit} /></CardContent>
+                  <CardContent><GpsEvolutionChart data={evolutionData} series={[{ key: "team", label: base.teamName, color: "#3ee6a8" }]} unit={metric.unit} /></CardContent>
                 </Card>
               </div>
             );
